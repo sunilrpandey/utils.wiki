@@ -1,3 +1,10 @@
+# Refresh/Load PATH on windows without restarting
+On cmd prompt, type
+> set PATH=C
+
+Restart cmd window, type below to verify  
+> echo %PATH%  
+
 # XWindow issue on wsl2
 - Get Ip address from 
 cat /etc/resolv.conf
